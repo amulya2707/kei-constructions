@@ -1,0 +1,19 @@
+<svg width="300" height="80" xmlns="http://www.w3.org/2000/svg">
+
+    <rect width="300" height="80" fill="#0B1F3A"></rect>
+
+    <polygon points="20,60 50,20 80,60" fill="#FDB813"></polygon>
+
+    <rect x="32" y="38" width="10" height="22" fill="white"></rect>
+    <rect x="47" y="30" width="10" height="30" fill="white"></rect>
+    <rect x="62" y="42" width="10" height="18" fill="white"></rect>
+
+    <text x="100" y="42" font-size="28" fill="white" font-weight="bold">
+          KEI
+    </text>
+
+    <text x="100" y="65" font-size="14" fill="#FDB813">
+          CONSTRUCTIONS
+    </text>
+
+</svg>
